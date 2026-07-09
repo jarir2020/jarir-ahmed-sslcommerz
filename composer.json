@@ -1,0 +1,34 @@
+{
+    "name": "jarir-ahmed/sslcommerz",
+    "description": "SSLCommerz payment gateway PHP SDK — initiate payments, validate transactions, handle IPN. Built for Bangladesh's leading payment gateway.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["sslcommerz", "payment", "bangladesh", "gateway", "bkash", "nagad", "rocket"],
+    "authors": [
+        {
+            "name": "Jarir Ahmed",
+            "email": "jarircse16@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "JarirAhmed\\SSLCommerz\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "JarirAhmed\\SSLCommerz\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
